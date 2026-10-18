@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PapyrusPDF\FontsKo;
+namespace Vicam\Pdf\FontsKo;
 
-use PapyrusPDF\Forms\{FormFontFallbacks, FormFontPackage};
+use Vicam\Pdf\Forms\{FormFontFallbacks, FormFontPackage};
 
 /** Static Regular Korean fonts; files are read lazily and subset-embedded. */
 final class NotoKo implements FormFontPackage
